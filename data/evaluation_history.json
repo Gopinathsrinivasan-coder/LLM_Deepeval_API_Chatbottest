@@ -1,0 +1,1042 @@
+[
+  {
+    "timestamp": "2026-05-09T13:28:44.496200",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.73,
+    "hallucination": 0.22,
+    "retrieval": 0.81,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:29:00.536282",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.73,
+    "faithfulness": 0.74,
+    "hallucination": 0.22,
+    "retrieval": 0.8,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:29:27.563060",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.7,
+    "faithfulness": 0.72,
+    "hallucination": 0.22,
+    "retrieval": 0.82,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:29:33.727520",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.7,
+    "faithfulness": 0.86,
+    "hallucination": 0.15,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:29:46.223508",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.75,
+    "faithfulness": 0.78,
+    "hallucination": 0.27,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:30:02.932953",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.75,
+    "faithfulness": 0.8,
+    "hallucination": 0.16,
+    "retrieval": 0.87,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:30:23.315690",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.74,
+    "faithfulness": 0.77,
+    "hallucination": 0.16,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:30:39.670770",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.76,
+    "faithfulness": 0.76,
+    "hallucination": 0.26,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:29:38.196646",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.67,
+    "faithfulness": 0.81,
+    "hallucination": 0.19,
+    "retrieval": 0.81,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:29:57.668535",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.71,
+    "faithfulness": 0.76,
+    "hallucination": 0.22,
+    "retrieval": 0.8,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:30:13.117840",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.75,
+    "faithfulness": 0.73,
+    "hallucination": 0.22,
+    "retrieval": 0.82,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:30:31.356035",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.8,
+    "hallucination": 0.17,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:30:47.635295",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.74,
+    "faithfulness": 0.74,
+    "hallucination": 0.29,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:31:04.246368",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.8,
+    "faithfulness": 0.68,
+    "hallucination": 0.21,
+    "retrieval": 0.87,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:31:15.326935",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.68,
+    "faithfulness": 0.79,
+    "hallucination": 0.16,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:31:22.827472",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.75,
+    "faithfulness": 0.78,
+    "hallucination": 0.26,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:54:53.560885",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.77,
+    "hallucination": 0.21,
+    "retrieval": 0.81,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:55:10.112028",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.64,
+    "faithfulness": 0.77,
+    "hallucination": 0.21,
+    "retrieval": 0.8,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:55:20.420493",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.76,
+    "faithfulness": 0.73,
+    "hallucination": 0.23,
+    "retrieval": 0.82,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:55:27.762402",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.73,
+    "faithfulness": 0.78,
+    "hallucination": 0.18,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:55:34.666362",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.62,
+    "faithfulness": 0.83,
+    "hallucination": 0.24,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:55:40.349776",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.72,
+    "faithfulness": 0.85,
+    "hallucination": 0.14,
+    "retrieval": 0.87,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:55:45.852401",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.75,
+    "faithfulness": 0.88,
+    "hallucination": 0.12,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T13:55:53.685609",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.71,
+    "faithfulness": 0.79,
+    "hallucination": 0.24,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T14:04:59.255339",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.68,
+    "faithfulness": 0.72,
+    "hallucination": 0.23,
+    "retrieval": 0.81,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T14:05:06.083674",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.59,
+    "faithfulness": 0.8,
+    "hallucination": 0.2,
+    "retrieval": 0.8,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-09T14:05:13.759608",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.8,
+    "hallucination": 0.19,
+    "retrieval": 0.82,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T14:05:20.359754",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.66,
+    "faithfulness": 0.77,
+    "hallucination": 0.19,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T14:05:29.157769",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.65,
+    "faithfulness": 0.78,
+    "hallucination": 0.27,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T14:05:39.967753",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.77,
+    "hallucination": 0.18,
+    "retrieval": 0.87,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T14:05:47.421669",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.84,
+    "hallucination": 0.14,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-09T14:05:52.337537",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.67,
+    "faithfulness": 0.8,
+    "hallucination": 0.24,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:05:06.576755",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.65,
+    "faithfulness": 0.71,
+    "hallucination": 0.24,
+    "retrieval": 0.81,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:05:20.257715",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.77,
+    "hallucination": 0.21,
+    "retrieval": 0.8,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:05:31.516556",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.76,
+    "hallucination": 0.21,
+    "retrieval": 0.82,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:05:39.261911",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.66,
+    "faithfulness": 0.8,
+    "hallucination": 0.18,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:05:52.733091",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.68,
+    "faithfulness": 0.69,
+    "hallucination": 0.31,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:05:57.559734",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.51,
+    "faithfulness": 0.86,
+    "hallucination": 0.14,
+    "retrieval": 0.87,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:06:04.491148",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.67,
+    "faithfulness": 0.82,
+    "hallucination": 0.15,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:06:11.694132",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.68,
+    "faithfulness": 0.78,
+    "hallucination": 0.25,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:11:55.952378",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.64,
+    "faithfulness": 0.82,
+    "hallucination": 0.19,
+    "retrieval": 0.81,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:12:03.213441",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.7,
+    "faithfulness": 0.83,
+    "hallucination": 0.19,
+    "retrieval": 0.8,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:12:10.123623",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.59,
+    "faithfulness": 0.79,
+    "hallucination": 0.2,
+    "retrieval": 0.82,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:12:19.602831",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.71,
+    "faithfulness": 0.81,
+    "hallucination": 0.17,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:12:30.026344",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.71,
+    "faithfulness": 0.77,
+    "hallucination": 0.27,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:12:36.529170",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.58,
+    "faithfulness": 0.82,
+    "hallucination": 0.16,
+    "retrieval": 0.87,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:12:43.530163",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.67,
+    "faithfulness": 0.85,
+    "hallucination": 0.14,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:12:56.442502",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.68,
+    "faithfulness": 0.74,
+    "hallucination": 0.27,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:33:06.747267",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.63,
+    "faithfulness": 0.76,
+    "hallucination": 0.21,
+    "retrieval": 0.81,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:33:17.861325",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.67,
+    "faithfulness": 0.73,
+    "hallucination": 0.23,
+    "retrieval": 0.8,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:33:27.280225",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.71,
+    "faithfulness": 0.8,
+    "hallucination": 0.19,
+    "retrieval": 0.82,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:33:35.364694",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.71,
+    "faithfulness": 0.81,
+    "hallucination": 0.17,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:33:41.409965",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.62,
+    "faithfulness": 0.8,
+    "hallucination": 0.26,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:33:53.643469",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.56,
+    "faithfulness": 0.71,
+    "hallucination": 0.21,
+    "retrieval": 0.87,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:34:03.202264",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.68,
+    "faithfulness": 0.78,
+    "hallucination": 0.17,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:34:10.162571",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.79,
+    "hallucination": 0.24,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:39:40.016410",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.74,
+    "faithfulness": 0.71,
+    "hallucination": 0.24,
+    "retrieval": 0.81,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:39:47.994462",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.52,
+    "faithfulness": 0.73,
+    "hallucination": 0.23,
+    "retrieval": 0.8,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:39:55.856833",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.61,
+    "faithfulness": 0.84,
+    "hallucination": 0.17,
+    "retrieval": 0.82,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:40:02.043543",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.67,
+    "faithfulness": 0.82,
+    "hallucination": 0.17,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:40:17.251724",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.71,
+    "faithfulness": 0.81,
+    "hallucination": 0.25,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:40:22.547588",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.58,
+    "faithfulness": 0.85,
+    "hallucination": 0.14,
+    "retrieval": 0.87,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:40:31.344451",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.78,
+    "hallucination": 0.17,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:40:39.441153",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.66,
+    "faithfulness": 0.79,
+    "hallucination": 0.24,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:44:11.435065",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.66,
+    "faithfulness": 0.79,
+    "hallucination": 0.2,
+    "retrieval": 0.81,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:44:18.384498",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.59,
+    "faithfulness": 0.85,
+    "hallucination": 0.18,
+    "retrieval": 0.8,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:44:37.425798",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.7,
+    "faithfulness": 0.73,
+    "hallucination": 0.23,
+    "retrieval": 0.82,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:44:44.485297",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.66,
+    "faithfulness": 0.86,
+    "hallucination": 0.15,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:45:12.980970",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.71,
+    "faithfulness": 0.78,
+    "hallucination": 0.27,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:45:22.487657",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.59,
+    "faithfulness": 0.77,
+    "hallucination": 0.18,
+    "retrieval": 0.87,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:45:31.498805",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.81,
+    "hallucination": 0.16,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:45:38.991513",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.68,
+    "faithfulness": 0.77,
+    "hallucination": 0.26,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:53:44.860782",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.65,
+    "faithfulness": 0.74,
+    "hallucination": 0.22,
+    "retrieval": 0.81,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:53:57.372945",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.74,
+    "faithfulness": 0.74,
+    "hallucination": 0.23,
+    "retrieval": 0.8,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:54:05.624905",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.67,
+    "faithfulness": 0.75,
+    "hallucination": 0.22,
+    "retrieval": 0.82,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:54:14.953846",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.66,
+    "faithfulness": 0.85,
+    "hallucination": 0.15,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:54:26.526627",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.65,
+    "faithfulness": 0.82,
+    "hallucination": 0.25,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:54:48.232921",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.7,
+    "faithfulness": 0.72,
+    "hallucination": 0.21,
+    "retrieval": 0.87,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:54:55.606989",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.54,
+    "faithfulness": 0.78,
+    "hallucination": 0.17,
+    "retrieval": 0.88,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:55:02.430096",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.7,
+    "faithfulness": 0.78,
+    "hallucination": 0.25,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:59:27.134571",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.56,
+    "faithfulness": 0.84,
+    "hallucination": 0.18,
+    "retrieval": 0.81,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T12:59:36.678544",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.63,
+    "faithfulness": 0.73,
+    "hallucination": 0.23,
+    "retrieval": 0.8,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:59:45.803453",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.7,
+    "faithfulness": 0.75,
+    "hallucination": 0.22,
+    "retrieval": 0.82,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T12:59:53.519786",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.68,
+    "faithfulness": 0.81,
+    "hallucination": 0.17,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T13:00:07.191990",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.68,
+    "faithfulness": 0.81,
+    "hallucination": 0.25,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T13:00:18.204587",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.75,
+    "hallucination": 0.19,
+    "retrieval": 0.87,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T13:00:25.843863",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.72,
+    "faithfulness": 0.85,
+    "hallucination": 0.14,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T13:00:31.243647",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.63,
+    "faithfulness": 0.81,
+    "hallucination": 0.23,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T13:03:06.414881",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.46,
+    "faithfulness": 0.83,
+    "hallucination": 0.18,
+    "retrieval": 0.81,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T13:03:14.377691",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.51,
+    "faithfulness": 0.84,
+    "hallucination": 0.18,
+    "retrieval": 0.8,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T13:03:22.633883",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.57,
+    "faithfulness": 0.79,
+    "hallucination": 0.2,
+    "retrieval": 0.82,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T13:03:29.752423",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.65,
+    "faithfulness": 0.79,
+    "hallucination": 0.18,
+    "retrieval": 0.85,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T13:03:40.295205",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.65,
+    "faithfulness": 0.82,
+    "hallucination": 0.25,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T13:04:04.664364",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.7,
+    "faithfulness": 0.79,
+    "hallucination": 0.17,
+    "retrieval": 0.87,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T13:04:13.874184",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.68,
+    "faithfulness": 0.85,
+    "hallucination": 0.14,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T13:04:18.734228",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.64,
+    "faithfulness": 0.81,
+    "hallucination": 0.23,
+    "retrieval": 0.72,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T15:05:08.111871",
+    "test_id": "tc_1",
+    "question": "What is AI?",
+    "answer_relevancy": 0.69,
+    "faithfulness": 0.75,
+    "hallucination": 0.22,
+    "retrieval": 0.81,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T15:05:13.661290",
+    "test_id": "tc_2",
+    "question": "What is cloud computing?",
+    "answer_relevancy": 0.76,
+    "faithfulness": 0.72,
+    "hallucination": 0.24,
+    "retrieval": 0.8,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T15:05:18.156127",
+    "test_id": "tc_3",
+    "question": "What is machine learning?",
+    "answer_relevancy": 0.71,
+    "faithfulness": 0.71,
+    "hallucination": 0.24,
+    "retrieval": 0.82,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T15:05:21.422573",
+    "test_id": "tc_4",
+    "question": "What is deep learning?",
+    "answer_relevancy": 0.59,
+    "faithfulness": 0.83,
+    "hallucination": 0.16,
+    "retrieval": 0.85,
+    "status": "FAIL"
+  },
+  {
+    "timestamp": "2026-05-11T15:05:26.120452",
+    "test_id": "tc_5",
+    "question": "What is generative AI?",
+    "answer_relevancy": 0.81,
+    "faithfulness": 0.8,
+    "hallucination": 0.26,
+    "retrieval": 0.69,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T15:05:29.811935",
+    "test_id": "tc_6",
+    "question": "What is DevOps?",
+    "answer_relevancy": 0.61,
+    "faithfulness": 0.72,
+    "hallucination": 0.21,
+    "retrieval": 0.87,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T15:05:34.286907",
+    "test_id": "tc_7",
+    "question": "What is an API?",
+    "answer_relevancy": 0.75,
+    "faithfulness": 0.85,
+    "hallucination": 0.14,
+    "retrieval": 0.88,
+    "status": "PASS"
+  },
+  {
+    "timestamp": "2026-05-11T15:05:38.191347",
+    "test_id": "tc_8",
+    "question": "What is cybersecurity?",
+    "answer_relevancy": 0.59,
+    "faithfulness": 0.74,
+    "hallucination": 0.27,
+    "retrieval": 0.72,
+    "status": "FAIL"
+  }
+]

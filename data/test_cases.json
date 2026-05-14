@@ -1,0 +1,59 @@
+[
+  {
+    "id": "tc_1",
+    "question": "What is AI?",
+    "context": [
+      "AI is Artificial Intelligence that enables machines to mimic human intelligence."
+    ]
+  },
+  {
+    "id": "tc_2",
+    "question": "What is cloud computing?",
+    "context": [
+      "Cloud computing delivers computing services like storage and servers over the internet."
+    ]
+  },
+  {
+    "id": "tc_3",
+    "question": "What is machine learning?",
+    "context": [
+      "Machine learning is a subset of AI that allows systems to learn from data."
+    ]
+  },
+
+  {
+    "id": "tc_4",
+    "question": "What is deep learning?",
+    "context": [
+      "Deep learning is a type of machine learning using neural networks with many layers."
+    ]
+  },
+  {
+    "id": "tc_5",
+    "question": "What is generative AI?",
+    "context": [
+      "Generative AI creates new content like text, images, or audio using trained models."
+    ]
+  },
+  {
+    "id": "tc_6",
+    "question": "What is DevOps?",
+    "context": [
+      "DevOps is a combination of development and operations to improve software delivery."
+    ]
+  },
+  {
+    "id": "tc_7",
+    "question": "What is an API?",
+    "context": [
+      "API is an Application Programming Interface that allows systems to communicate."
+    ]
+  },
+  {
+    "id": "tc_8",
+    "question": "What is cybersecurity?",
+    "context": [
+      "Cybersecurity protects systems, networks, and data from digital attacks."
+    ]
+  }
+]
